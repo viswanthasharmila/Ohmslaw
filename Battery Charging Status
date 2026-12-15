@@ -1,0 +1,10 @@
+level = int(input("Enter battery percentage: "))
+
+if level < 0 or level > 100:
+    print("Invalid Reading")
+elif level == 100:
+    print("Charging Complete")
+elif level < 30:
+    print("Charging Recommended")
+else:
+    print("Battery Level Satisfactory")
