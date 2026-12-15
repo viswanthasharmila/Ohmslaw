@@ -1,0 +1,7 @@
+import math
+
+f = float(input("Enter frequency: "))
+
+w = 2 * math.pi * f
+
+print("Angular Frequency =", w, "rad/s")
