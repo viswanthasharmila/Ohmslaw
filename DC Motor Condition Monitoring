@@ -1,0 +1,9 @@
+voltage = float(input("Enter motor voltage: "))
+current = float(input("Enter motor current: "))
+
+if voltage <= 0 or current < 0:
+    print("Invalid readings")
+elif voltage > 250 or current > 20:
+    print("Motor Status: Abnormal")
+else:
+    print("Motor Status: Normal")
