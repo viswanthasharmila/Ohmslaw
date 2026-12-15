@@ -1,0 +1,6 @@
+maximum_demand = float(input("Enter maximum demand: "))
+connected_load = float(input("Enter connected load: "))
+
+factor = maximum_demand / connected_load
+
+print("Demand Factor =", factor)
