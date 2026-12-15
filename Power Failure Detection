@@ -1,0 +1,6 @@
+voltage = float(input("Enter supply voltage: "))
+
+if voltage == 0:
+    print("Power Failure Detected")
+else:
+    print("Power Supply Available")
