@@ -1,0 +1,6 @@
+output = float(input("Enter power generation in MW: "))
+
+if output <= 0:
+    print("Power Generation Stopped")
+else:
+    print("Power Plant Generating Electricity")
