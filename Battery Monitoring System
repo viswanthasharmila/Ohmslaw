@@ -1,0 +1,10 @@
+battery = float(input("Enter battery percentage: "))
+
+if battery >= 80:
+    print("Battery: Fully Charged")
+elif battery >= 40:
+    print("Battery: Medium")
+elif battery > 0:
+    print("Battery: Low")
+else:
+    print("Battery: Empty")
