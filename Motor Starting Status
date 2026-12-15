@@ -1,0 +1,8 @@
+command = input("Enter motor command (START/STOP): ").upper()
+
+if command == "START":
+    print("Motor Start Command Received")
+elif command == "STOP":
+    print("Motor Stop Command Received")
+else:
+    print("Invalid Command")
