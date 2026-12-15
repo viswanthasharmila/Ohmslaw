@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class MotorSpeed {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter frequency: ");
+        double f = sc.nextDouble();
+
+        System.out.print("Enter number of poles: ");
+        int poles = sc.nextInt();
+
+        double speed = (120 * f) / poles;
+
+        System.out.println("Synchronous Speed = " + speed + " RPM");
+        sc.close();
+    }
+}
