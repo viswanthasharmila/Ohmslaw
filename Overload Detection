@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class Overload {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter current: ");
+        double current = sc.nextDouble();
+
+        if (current > 15) {
+            System.out.println("Overload Detected");
+        } else {
+            System.out.println("Normal Operation");
+        }
+
+        sc.close();
+    }
+}
