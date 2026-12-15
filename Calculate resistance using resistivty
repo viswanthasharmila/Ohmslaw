@@ -1,0 +1,7 @@
+rho = float(input("Enter resistivity: "))
+length = float(input("Enter length: "))
+area = float(input("Enter area: "))
+
+r = rho * length / area
+
+print("Resistance =", r, "Ohms")
