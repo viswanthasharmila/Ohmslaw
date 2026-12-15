@@ -1,0 +1,4 @@
+equipment = ["Transformer", "Circuit Breaker", "Isolator", "Busbar"]
+
+for item in equipment:
+    print(item, "- Inspection Required")
