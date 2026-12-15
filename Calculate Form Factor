@@ -1,0 +1,6 @@
+vrms = float(input("Enter RMS voltage: "))
+vavg = float(input("Enter average voltage: "))
+
+form_factor = vrms / vavg
+
+print("Form Factor =", form_factor)
