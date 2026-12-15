@@ -1,0 +1,8 @@
+xs = float(input("Enter synchronous reactance: "))
+ra = float(input("Enter armature resistance: "))
+
+import math
+
+z = math.sqrt(xs**2 + ra**2)
+
+print("Synchronous Impedance =", z, "Ohms")
