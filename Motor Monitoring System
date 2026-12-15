@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+class Motor {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter voltage: ");
+        double voltage = sc.nextDouble();
+
+        System.out.print("Enter current: ");
+        double current = sc.nextDouble();
+
+        if (voltage <= 0 || current < 0) {
+            System.out.println("Invalid Readings");
+        } else if (voltage > 250 || current > 20) {
+            System.out.println("Abnormal Motor");
+        } else {
+            System.out.println("Motor Normal");
+        }
+
+        sc.close();
+    }
+}
