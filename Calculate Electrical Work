@@ -1,0 +1,6 @@
+power = float(input("Enter power in watts: "))
+time = float(input("Enter time in seconds: "))
+
+work = power * time
+
+print("Electrical Work =", work, "Joules")
