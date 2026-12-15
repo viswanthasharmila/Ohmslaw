@@ -1,0 +1,10 @@
+load = float(input("Enter connected load in kW: "))
+
+if load < 0:
+    print("Invalid Load")
+elif load <= 5:
+    print("Domestic Load")
+elif load <= 50:
+    print("Commercial Load")
+else:
+    print("Industrial Load")
