@@ -1,0 +1,6 @@
+power = float(input("Enter power in watts: "))
+time = float(input("Enter time in hours: "))
+
+energy = (power * time) / 1000
+
+print("Energy =", energy, "kWh")
