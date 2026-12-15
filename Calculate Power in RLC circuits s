@@ -1,0 +1,14 @@
+import math
+
+v = float(input("Enter voltage: "))
+r = float(input("Enter resistance: "))
+xl = float(input("Enter inductive reactance: "))
+xc = float(input("Enter capacitive reactance: "))
+
+z = math.sqrt(r**2 + (xl-xc)**2)
+i = v / z
+power = i**2 * r
+
+print("Impedance =", z)
+print("Current =", i)
+print("Real Power =", power, "Watts")
