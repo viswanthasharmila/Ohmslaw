@@ -1,0 +1,7 @@
+current = float(input("Enter motor current: "))
+limit = 15
+
+if current > limit:
+    print("Overload Detected!")
+else:
+    print("Motor Operating Normally")
