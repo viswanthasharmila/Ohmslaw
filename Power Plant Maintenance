@@ -1,0 +1,6 @@
+days = int(input("Enter operating days: "))
+
+if days >= 90:
+    print("Schedule Maintenance")
+else:
+    print("Continue Monitoring")
