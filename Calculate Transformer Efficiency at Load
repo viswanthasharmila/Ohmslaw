@@ -1,0 +1,7 @@
+output = float(input("Enter output power: "))
+iron_loss = float(input("Enter iron loss: "))
+copper_loss = float(input("Enter copper loss: "))
+
+efficiency = output / (output + iron_loss + copper_loss) * 100
+
+print("Transformer Efficiency =", efficiency, "%")
