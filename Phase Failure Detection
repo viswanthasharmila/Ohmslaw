@@ -1,0 +1,8 @@
+r = float(input("Enter R phase voltage: "))
+y = float(input("Enter Y phase voltage: "))
+b = float(input("Enter B phase voltage: "))
+
+if r == 0 or y == 0 or b == 0:
+    print("Phase Failure Detected")
+else:
+    print("All Three Phases Available")
