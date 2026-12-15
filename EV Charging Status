@@ -1,0 +1,10 @@
+battery = int(input("Enter EV battery percentage: "))
+
+if battery < 0 or battery > 100:
+    print("Invalid Battery Level")
+elif battery == 100:
+    print("Charging Complete")
+elif battery < 20:
+    print("Battery Low: Charging Recommended")
+else:
+    print("Battery Charging/Available")
