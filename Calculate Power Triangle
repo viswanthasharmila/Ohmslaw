@@ -1,0 +1,8 @@
+import math
+
+p = float(input("Enter active power in watts: "))
+q = float(input("Enter reactive power in VAR: "))
+
+s = math.sqrt(p**2 + q**2)
+
+print("Apparent Power =", s, "VA")
