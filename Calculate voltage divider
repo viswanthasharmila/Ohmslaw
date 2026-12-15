@@ -1,0 +1,7 @@
+v = float(input("Enter input voltage: "))
+r1 = float(input("Enter R1: "))
+r2 = float(input("Enter R2: "))
+
+vout = (v * r2) / (r1 + r2)
+
+print("Output Voltage =", vout, "Volts")
