@@ -1,0 +1,6 @@
+v1 = float(input("Enter primary voltage: "))
+v2 = float(input("Enter secondary voltage: "))
+
+ratio = v1 / v2
+
+print("Turns Ratio =", ratio)
