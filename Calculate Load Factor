@@ -1,0 +1,6 @@
+average = float(input("Enter average load: "))
+maximum = float(input("Enter maximum load: "))
+
+factor = average / maximum
+
+print("Load Factor =", factor)
