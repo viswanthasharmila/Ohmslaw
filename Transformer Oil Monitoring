@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+class TransformerOil {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter oil condition: ");
+        String oil = sc.nextLine();
+
+        if (oil.equalsIgnoreCase("GOOD")) {
+            System.out.println("Oil Condition Normal");
+        } else if (oil.equalsIgnoreCase("BAD")) {
+            System.out.println("Oil Inspection Required");
+        } else {
+            System.out.println("Invalid Input");
+        }
+
+        sc.close();
+    }
+}
