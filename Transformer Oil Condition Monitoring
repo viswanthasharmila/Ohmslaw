@@ -1,0 +1,8 @@
+oil = input("Enter oil condition (GOOD/BAD): ").upper()
+
+if oil == "GOOD":
+    print("Transformer Oil Condition: Normal")
+elif oil == "BAD":
+    print("Oil Inspection Required")
+else:
+    print("Invalid Input")
