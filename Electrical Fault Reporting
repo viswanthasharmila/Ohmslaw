@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+class FaultReport {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter equipment name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter fault type: ");
+        String fault = sc.nextLine();
+
+        System.out.println("FAULT REPORT");
+        System.out.println("Equipment: " + name);
+        System.out.println("Fault: " + fault);
+        System.out.println("Status: Inspection Required");
+
+        sc.close();
+    }
+}
