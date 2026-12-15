@@ -1,0 +1,9 @@
+n = int(input("Enter number of incoming currents: "))
+
+total = 0
+
+for x in range(n):
+    current = float(input("Enter incoming current: "))
+    total += current
+
+print("Total Incoming Current =", total, "A")
