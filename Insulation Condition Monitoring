@@ -1,0 +1,6 @@
+condition = input("Enter insulation condition (GOOD/POOR): ").upper()
+
+if condition == "GOOD":
+    print("Insulation Condition: Safe")
+else:
+    print("Insulation Condition: Needs Inspection")
