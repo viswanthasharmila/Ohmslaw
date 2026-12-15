@@ -1,0 +1,6 @@
+vdc = float(input("Enter DC output voltage: "))
+vac = float(input("Enter AC input voltage: "))
+
+efficiency = (vdc / vac) * 100
+
+print("Voltage Ratio =", efficiency, "%")
