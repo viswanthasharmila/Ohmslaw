@@ -1,0 +1,6 @@
+i = float(input("Enter current: "))
+r = float(input("Enter resistance: "))
+
+loss = i * i * r
+
+print("Copper Loss =", loss, "Watts")
