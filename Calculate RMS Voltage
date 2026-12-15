@@ -1,0 +1,7 @@
+import math
+
+vmax = float(input("Enter maximum voltage: "))
+
+vrms = vmax / math.sqrt(2)
+
+print("RMS Voltage =", vrms, "Volts")
