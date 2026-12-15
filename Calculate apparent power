@@ -1,0 +1,6 @@
+v = float(input("Enter voltage: "))
+i = float(input("Enter current: "))
+
+s = v * i
+
+print("Apparent Power =", s, "VA")
