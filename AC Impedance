@@ -1,0 +1,8 @@
+import math
+
+r = float(input("Enter resistance: "))
+x = float(input("Enter reactance: "))
+
+z = math.sqrt(r**2+x**2)
+
+print("Impedance =", z, "Ohms")
