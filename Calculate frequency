@@ -1,0 +1,5 @@
+time = float(input("Enter time period in seconds: "))
+
+frequency = 1 / time
+
+print("Frequency =", frequency, "Hz")
