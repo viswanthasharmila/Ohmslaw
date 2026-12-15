@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+class Generator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter generator status: ");
+        String status = sc.nextLine();
+
+        if (status.equalsIgnoreCase("ON")) {
+            System.out.println("Generator Running");
+        } else if (status.equalsIgnoreCase("OFF")) {
+            System.out.println("Generator Stopped");
+        } else {
+            System.out.println("Invalid Status");
+        }
+
+        sc.close();
+    }
+}
