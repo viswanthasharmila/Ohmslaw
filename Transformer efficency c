@@ -1,0 +1,6 @@
+output = float(input("Enter output power: "))
+input_power = float(input("Enter input power: "))
+
+efficiency = (output / input_power) * 100
+
+print("Efficiency =", efficiency, "%")
