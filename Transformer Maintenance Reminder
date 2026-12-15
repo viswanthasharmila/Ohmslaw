@@ -1,0 +1,6 @@
+days = int(input("Enter days since last maintenance: "))
+
+if days >= 180:
+    print("Maintenance Required")
+else:
+    print("Maintenance Not Due")
