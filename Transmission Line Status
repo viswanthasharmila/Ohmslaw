@@ -1,0 +1,8 @@
+status = input("Enter line status (ACTIVE/INACTIVE): ").upper()
+
+if status == "ACTIVE":
+    print("Transmission Line is Active")
+elif status == "INACTIVE":
+    print("Transmission Line is Inactive")
+else:
+    print("Invalid Status")
