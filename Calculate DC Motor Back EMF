@@ -1,0 +1,7 @@
+v = float(input("Enter supply voltage: "))
+i = float(input("Enter armature current: "))
+r = float(input("Enter armature resistance: "))
+
+eb = v - (i * r)
+
+print("Back EMF =", eb, "Volts")
