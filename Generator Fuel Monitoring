@@ -1,0 +1,8 @@
+fuel = float(input("Enter fuel level percentage: "))
+
+if fuel < 0 or fuel > 100:
+    print("Invalid Reading")
+elif fuel <= 20:
+    print("Low Fuel Warning")
+else:
+    print("Fuel Level Normal")
