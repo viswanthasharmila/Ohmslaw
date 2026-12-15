@@ -1,0 +1,6 @@
+days = int(input("Enter days since last cleaning: "))
+
+if days >= 15:
+    print("Solar Panel Cleaning Required")
+else:
+    print("Solar Panel Cleaning Not Required")
