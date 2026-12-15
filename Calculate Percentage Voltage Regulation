@@ -1,0 +1,6 @@
+nl = float(input("Enter no-load voltage: "))
+fl = float(input("Enter full-load voltage: "))
+
+regulation = ((nl - fl) / fl) * 100
+
+print("Voltage Regulation =", regulation, "%")
