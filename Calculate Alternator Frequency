@@ -1,0 +1,6 @@
+p = int(input("Enter number of poles: "))
+n = float(input("Enter speed in RPM: "))
+
+f = (p * n) / 120
+
+print("Frequency =", f, "Hz")
