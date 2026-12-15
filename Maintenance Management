@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class Maintenance {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter working days: ");
+        int days = sc.nextInt();
+
+        if (days >= 180) {
+            System.out.println("Maintenance Required");
+        } else {
+            System.out.println("Maintenance Not Required Yet");
+        }
+
+        sc.close();
+    }
+}
