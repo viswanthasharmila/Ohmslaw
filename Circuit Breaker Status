@@ -1,0 +1,8 @@
+status = input("Enter breaker status (ON/OFF): ").upper()
+
+if status == "ON":
+    print("Circuit Breaker: Closed")
+elif status == "OFF":
+    print("Circuit Breaker: Open")
+else:
+    print("Invalid Status")
