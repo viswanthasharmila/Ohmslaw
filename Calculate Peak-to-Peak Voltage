@@ -1,0 +1,5 @@
+vmax = float(input("Enter maximum voltage: "))
+
+vpp = 2 * vmax
+
+print("Peak-to-Peak Voltage =", vpp, "Volts")
