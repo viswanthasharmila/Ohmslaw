@@ -1,0 +1,8 @@
+temperature = float(input("Enter transformer temperature: "))
+
+if temperature < 40:
+    print("Transformer Status: Normal")
+elif temperature <= 70:
+    print("Transformer Status: Warning")
+else:
+    print("Transformer Status: High Temperature")
