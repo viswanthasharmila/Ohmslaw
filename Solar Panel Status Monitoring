@@ -1,0 +1,6 @@
+sunlight = input("Is sunlight available? (yes/no): ").lower()
+
+if sunlight == "yes":
+    print("Solar Panel Generating Power")
+else:
+    print("Solar Power Generation Low")
