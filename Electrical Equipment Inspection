@@ -1,0 +1,7 @@
+equipment = input("Enter equipment name: ")
+condition = input("Enter condition (GOOD/FAULTY): ").upper()
+
+if condition == "GOOD":
+    print(equipment, "is in good condition")
+else:
+    print(equipment, "requires inspection")
