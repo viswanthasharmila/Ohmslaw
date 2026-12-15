@@ -1,0 +1,11 @@
+import math
+
+v = float(input("Enter line voltage: "))
+i = float(input("Enter line current: "))
+pf = float(input("Enter power factor: "))
+
+sin_angle = math.sqrt(1 - pf ** 2)
+
+q = math.sqrt(3) * v * i * sin_angle
+
+print("Reactive Power =", q, "VAR")
