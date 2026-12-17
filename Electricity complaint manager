@@ -1,0 +1,13 @@
+complaints = []
+
+while True:
+    complaint = input("Enter complaint (or exit): ")
+
+    if complaint.lower() == "exit":
+        break
+
+    complaints.append(complaint)
+
+print("\nComplaint Records:")
+for item in complaints:
+    print(item)
