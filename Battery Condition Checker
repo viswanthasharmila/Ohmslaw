@@ -1,0 +1,12 @@
+print("BATTERY MONITOR")
+
+battery = int(input("Enter battery charge percentage: "))
+
+if battery >= 80:
+    print("Battery condition: High charge")
+elif battery >= 40:
+    print("Battery condition: Medium charge")
+elif battery >= 20:
+    print("Battery condition: Low charge")
+else:
+    print("Battery needs charging")
