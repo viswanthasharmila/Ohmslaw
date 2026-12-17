@@ -1,0 +1,10 @@
+voltage = int(input("Enter supply voltage: "))
+
+if voltage == 0:
+    print("Power Failure")
+elif voltage < 200:
+    print("Low Voltage")
+elif voltage > 250:
+    print("High Voltage")
+else:
+    print("Normal Power Supply")
