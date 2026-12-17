@@ -1,0 +1,6 @@
+units = float(input("Enter electricity units: "))
+
+if units > 200:
+    print("High Energy Consumption")
+else:
+    print("Normal Energy Consumption")
