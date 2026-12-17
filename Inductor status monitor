@@ -1,0 +1,8 @@
+print("INDUCTOR MONITORING")
+
+status = input("Enter inductor status (GOOD/BAD): ").upper()
+
+if status == "GOOD":
+    print("Inductor is working properly")
+else:
+    print("Inductor needs inspection")
