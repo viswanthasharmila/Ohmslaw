@@ -1,0 +1,12 @@
+print("INDUCTANCE CLASSIFICATION")
+
+inductance = float(input("Enter inductance in Henry: "))
+
+if inductance < 0:
+    print("Invalid value")
+elif inductance < 0.001:
+    print("Low Inductance")
+elif inductance < 1:
+    print("Medium Inductance")
+else:
+    print("High Inductance")
