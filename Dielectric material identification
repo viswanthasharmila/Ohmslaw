@@ -1,0 +1,8 @@
+material = input("Enter dielectric material: ").lower()
+
+materials = ["mica", "glass", "ceramic", "rubber", "paper"]
+
+if material in materials:
+    print("Material can be used as an electrical insulator")
+else:
+    print("Material not found in database")
