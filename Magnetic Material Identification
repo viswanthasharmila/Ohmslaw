@@ -1,0 +1,10 @@
+material = input("Enter magnetic material: ").lower()
+
+if material == "iron":
+    print("Ferromagnetic material")
+elif material == "copper":
+    print("Diamagnetic material")
+elif material == "aluminium":
+    print("Paramagnetic material")
+else:
+    print("Material not identified")
