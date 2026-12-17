@@ -1,0 +1,6 @@
+fuse = input("Enter fuse condition (GOOD/BLOWN): ")
+
+if fuse.upper() == "BLOWN":
+    print("Fuse Failure Detected")
+else:
+    print("Fuse Condition is Normal")
