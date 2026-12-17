@@ -1,0 +1,9 @@
+costs = []
+
+n = int(input("Enter number of maintenance expenses: "))
+
+for i in range(n):
+    cost = float(input("Enter expense: "))
+    costs.append(cost)
+
+print("Total Maintenance Cost:", sum(costs))
