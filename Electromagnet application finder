@@ -1,0 +1,6 @@
+applications = ["Electric Bell", "Relay", "Crane", "Motor"]
+
+print("Electromagnet Applications:")
+
+for item in applications:
+    print("-", item)
