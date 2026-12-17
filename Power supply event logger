@@ -1,0 +1,9 @@
+events = []
+
+for i in range(3):
+    event = input("Enter power event: ")
+    events.append(event)
+
+print("\nPower Event History:")
+for event in events:
+    print("-", event)
