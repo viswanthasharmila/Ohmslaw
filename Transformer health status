@@ -1,0 +1,12 @@
+print("TRANSFORMER HEALTH MONITOR")
+
+temperature = float(input("Enter transformer temperature: "))
+oil_level = int(input("Enter oil level percentage: "))
+load = int(input("Enter load percentage: "))
+
+if temperature > 90 or oil_level < 30 or load > 100:
+    print("Status: Critical")
+elif temperature > 75 or oil_level < 50 or load > 80:
+    print("Status: Warning")
+else:
+    print("Status: Normal")
