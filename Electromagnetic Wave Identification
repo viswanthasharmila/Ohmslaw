@@ -1,0 +1,9 @@
+wave = input("Enter electromagnetic wave: ").lower()
+
+waves = ["radio", "microwave", "infrared",
+         "visible", "ultraviolet", "x-ray", "gamma"]
+
+if wave in waves:
+    print(wave, "is an electromagnetic wave")
+else:
+    print("Unknown wave")
