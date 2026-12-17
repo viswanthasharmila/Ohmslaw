@@ -1,0 +1,6 @@
+print("RESISTANCE TYPE IDENTIFICATION")
+
+types = ["Fixed Resistor", "Variable Resistor", "Thermistor", "LDR"]
+
+for item in types:
+    print(item)
