@@ -1,0 +1,13 @@
+print("SOLAR PANEL MONITOR")
+
+sunlight = int(input("Enter sunlight level (0-100): "))
+panel = input("Is panel connected? YES/NO: ").upper()
+
+if panel == "NO":
+    print("Panel disconnected")
+elif sunlight >= 70:
+    print("High sunlight availability")
+elif sunlight >= 30:
+    print("Medium sunlight availability")
+else:
+    print("Low sunlight availability")
