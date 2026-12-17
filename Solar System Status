@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+class SolarSystem {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Solar system ON/OFF: ");
+        String status = sc.nextLine();
+
+        if(status.equalsIgnoreCase("ON"))
+            System.out.println("Solar system active");
+        else
+            System.out.println("Solar system inactive");
+
+        sc.close();
+    }
+}
