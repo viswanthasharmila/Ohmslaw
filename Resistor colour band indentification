@@ -1,0 +1,12 @@
+colour = input("Enter resistor colour: ").lower()
+
+if colour == "red":
+    print("Colour code value: 2")
+elif colour == "brown":
+    print("Colour code value: 1")
+elif colour == "green":
+    print("Colour code value: 5")
+elif colour == "blue":
+    print("Colour code value: 6")
+else:
+    print("Other colour")
