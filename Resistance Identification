@@ -1,0 +1,10 @@
+print("RESISTANCE IDENTIFICATION")
+
+r = float(input("Enter resistance value: "))
+
+if r < 10:
+    print("Low Resistance")
+elif r < 1000:
+    print("Medium Resistance")
+else:
+    print("High Resistance")
