@@ -1,0 +1,10 @@
+source = input("Enter source: ").lower()
+
+if source == "bar magnet":
+    print("Permanent magnetic field")
+elif source == "current carrying conductor":
+    print("Magnetic field produced by electric current")
+elif source == "electromagnet":
+    print("Magnetic field controlled by electric current")
+else:
+    print("Unknown source")
