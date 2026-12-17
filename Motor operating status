@@ -1,0 +1,11 @@
+print("MOTOR MONITORING SYSTEM")
+
+motor = input("Is motor ON or OFF? ").upper()
+temperature = int(input("Enter motor temperature: "))
+
+if motor == "OFF":
+    print("Motor is not running")
+elif temperature > 80:
+    print("Motor temperature is high")
+else:
+    print("Motor is operating normally")
