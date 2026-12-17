@@ -1,0 +1,8 @@
+voltage = int(input("Enter voltage: "))
+
+if voltage > 250:
+    print("High Voltage Alert")
+elif voltage < 200:
+    print("Low Voltage Alert")
+else:
+    print("Voltage is Normal")
