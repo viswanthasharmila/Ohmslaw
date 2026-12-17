@@ -1,0 +1,6 @@
+status = input("Generator ON/OFF: ").upper()
+
+if status == "ON":
+    print("Generator is running")
+else:
+    print("Generator is stopped")
