@@ -1,0 +1,8 @@
+components = {
+    "Resistor": "Available",
+    "Inductor": "Available",
+    "Capacitor": "Available"
+}
+
+for name, status in components.items():
+    print(name, ":", status)
