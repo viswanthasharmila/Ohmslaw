@@ -1,0 +1,7 @@
+earthing = input("Is earthing available? YES/NO: ").upper()
+insulation = input("Is insulation healthy? YES/NO: ").upper()
+
+if earthing == "YES" and insulation == "YES":
+    print("Basic safety checks passed")
+else:
+    print("Safety inspection required")
