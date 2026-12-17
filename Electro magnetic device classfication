@@ -1,0 +1,10 @@
+device = input("Enter device name: ").lower()
+
+if device in ["transformer", "inductor"]:
+    print("Magnetic field based device")
+elif device in ["capacitor", "condenser"]:
+    print("Electric field based device")
+elif device == "motor":
+    print("Electromechanical device")
+else:
+    print("Device not identified")
