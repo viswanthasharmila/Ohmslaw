@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+class EquipmentStatus {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter equipment name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter status (Working/Not Working): ");
+        String status = sc.nextLine();
+
+        System.out.println("Equipment: " + name);
+        System.out.println("Current Status: " + status);
+
+        sc.close();
+    }
+}
