@@ -1,0 +1,8 @@
+speed = float(input("Enter wind speed: "))
+
+if speed >= 15:
+    print("High Wind Energy")
+elif speed >= 5:
+    print("Moderate Wind Energy")
+else:
+    print("Low Wind Energy")
