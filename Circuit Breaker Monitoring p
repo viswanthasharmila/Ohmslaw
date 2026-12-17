@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+class CircuitBreaker {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("CIRCUIT BREAKER MONITOR");
+
+        System.out.print("Enter breaker status (ON/OFF): ");
+        String status = sc.nextLine();
+
+        if (status.equalsIgnoreCase("ON")) {
+            System.out.println("Circuit is connected");
+        } else {
+            System.out.println("Circuit is disconnected");
+        }
+
+        sc.close();
+    }
+}
