@@ -1,0 +1,8 @@
+light = input("Enter light condition (DAY/NIGHT): ")
+
+if light.upper() == "NIGHT":
+    print("Street Lights: ON")
+elif light.upper() == "DAY":
+    print("Street Lights: OFF")
+else:
+    print("Invalid Input")
