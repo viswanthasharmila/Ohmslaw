@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+class Machine {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter machine name: ");
+        String name = sc.nextLine().toLowerCase();
+
+        if(name.equals("transformer"))
+            System.out.println("Static Electrical Machine");
+        else if(name.equals("motor"))
+            System.out.println("Rotating Electrical Machine");
+        else if(name.equals("generator"))
+            System.out.println("Rotating Electrical Machine");
+        else
+            System.out.println("Unknown machine");
+
+        sc.close();
+    }
+}
