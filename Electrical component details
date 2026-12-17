@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+class ComponentDetails {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter component: ");
+        String component = sc.nextLine();
+
+        System.out.print("Enter condition: ");
+        String condition = sc.nextLine();
+
+        System.out.println("Component: " + component);
+        System.out.println("Condition: " + condition);
+        System.out.println("Record completed");
+
+        sc.close();
+    }
+}
