@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+class CapacitorType {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter capacitor type: ");
+        String type = sc.nextLine();
+
+        if(type.equalsIgnoreCase("Ceramic"))
+            System.out.println("Ceramic Capacitor");
+        else if(type.equalsIgnoreCase("Electrolytic"))
+            System.out.println("Electrolytic Capacitor");
+        else if(type.equalsIgnoreCase("Film"))
+            System.out.println("Film Capacitor");
+        else
+            System.out.println("Unknown type");
+
+        sc.close();
+    }
+}
