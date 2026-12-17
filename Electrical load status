@@ -1,0 +1,8 @@
+load = int(input("Enter load percentage: "))
+
+if load > 90:
+    print("Overload Warning")
+elif load > 60:
+    print("Load is Moderate")
+else:
+    print("Load is Normal")
