@@ -1,0 +1,6 @@
+hours = float(input("Enter motor running hours: "))
+
+if hours >= 100:
+    print("Maintenance Required")
+else:
+    print("Motor Working Hours Normal")
