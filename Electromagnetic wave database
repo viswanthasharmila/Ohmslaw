@@ -1,0 +1,10 @@
+waves = {
+    "Radio": "Communication",
+    "Microwave": "Radar",
+    "Infrared": "Remote control",
+    "X-ray": "Medical imaging",
+    "Gamma": "Scientific applications"
+}
+
+for wave, application in waves.items():
+    print(wave, "->", application)
