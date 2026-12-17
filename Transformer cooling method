@@ -1,0 +1,10 @@
+cooling = input("Enter cooling method: ").upper()
+
+if cooling == "ONAN":
+    print("Oil Natural Air Natural")
+elif cooling == "ONAF":
+    print("Oil Natural Air Forced")
+elif cooling == "OFAF":
+    print("Oil Forced Air Forced")
+else:
+    print("Other cooling method")
