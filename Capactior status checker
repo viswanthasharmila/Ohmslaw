@@ -1,0 +1,8 @@
+print("CAPACITOR STATUS CHECKER")
+
+status = input("Enter capacitor condition (GOOD/BAD): ").upper()
+
+if status == "GOOD":
+    print("Capacitor is healthy")
+else:
+    print("Capacitor needs replacement")
