@@ -1,0 +1,9 @@
+materials = {
+    "Iron": "Ferromagnetic",
+    "Copper": "Diamagnetic",
+    "Aluminium": "Paramagnetic",
+    "Nickel": "Ferromagnetic"
+}
+
+for name, category in materials.items():
+    print(name, ":", category)
