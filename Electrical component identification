@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+class Component {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter component name: ");
+        String name = sc.nextLine().toLowerCase();
+
+        switch(name) {
+            case "resistor":
+                System.out.println("Opposes current flow");
+                break;
+            case "inductor":
+                System.out.println("Stores energy in magnetic field");
+                break;
+            case "capacitor":
+                System.out.println("Stores energy in electric field");
+                break;
+            default:
+                System.out.println("Unknown component");
+        }
+
+        sc.close();
+    }
+}
