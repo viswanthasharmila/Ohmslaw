@@ -1,0 +1,6 @@
+print("INDUCTOR IDENTIFICATION")
+
+types = ["Air Core", "Iron Core", "Ferrite Core"]
+
+for item in types:
+    print(item)
