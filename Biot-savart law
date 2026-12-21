@@ -1,0 +1,17 @@
+import math
+
+print("BIOT-SAVART LAW")
+
+mu = 4 * math.pi * 1e-7
+
+I = float(input("Enter current (A): "))
+dl = float(input("Enter length element (m): "))
+theta = float(input("Enter angle (degrees): "))
+r = float(input("Enter distance (m): "))
+
+if r > 0:
+    B = (mu / (4 * math.pi)) * I * dl * math.sin(math.radians(theta)) / (r ** 2)
+
+    print("Magnetic field =", B, "Tesla")
+else:
+    print("Distance must be greater than zero")
