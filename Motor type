@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class MotorType {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter motor type: ");
+        String motor = sc.nextLine();
+
+        if (motor.equalsIgnoreCase("induction")) {
+            System.out.println("Induction Motor");
+        } else if (motor.equalsIgnoreCase("synchronous")) {
+            System.out.println("Synchronous Motor");
+        } else {
+            System.out.println("Unknown Motor Type");
+        }
+    }
+}
