@@ -1,0 +1,11 @@
+print("KIRCHHOFF'S CURRENT LAW")
+
+entering = float(input("Enter total entering current: "))
+leaving = float(input("Enter total leaving current: "))
+
+if entering == leaving:
+    print("KCL is satisfied")
+else:
+    print("KCL is not satisfied")
+
+print("Current Difference =", abs(entering - leaving), "A")
