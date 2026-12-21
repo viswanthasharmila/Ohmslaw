@@ -1,0 +1,10 @@
+equipment = {
+    "transformer": "Transfers electrical energy",
+    "motor": "Converts electrical energy into mechanical energy",
+    "generator": "Converts mechanical energy into electrical energy",
+    "capacitor": "Stores electrical energy"
+}
+
+name = input("Enter equipment name: ").lower()
+
+print(equipment.get(name, "Equipment not found"))
