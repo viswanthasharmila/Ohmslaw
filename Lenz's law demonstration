@@ -1,0 +1,12 @@
+print("LENZ'S LAW DEMONSTRATION")
+
+change = input("Enter flux change (increase/decrease): ").lower()
+
+if change == "increase":
+    print("Induced current opposes the increase in flux.")
+elif change == "decrease":
+    print("Induced current opposes the decrease in flux.")
+else:
+    print("No change in magnetic flux.")
+
+print("According to Lenz's Law, induced current opposes the cause producing it.")
