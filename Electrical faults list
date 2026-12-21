@@ -1,0 +1,15 @@
+class FaultList {
+    public static void main(String[] args) {
+
+        String[] faults = {
+            "Overload",
+            "Short Circuit",
+            "Earth Fault",
+            "Open Circuit"
+        };
+
+        for(String fault : faults) {
+            System.out.println(fault);
+        }
+    }
+}
