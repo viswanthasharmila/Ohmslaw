@@ -1,0 +1,8 @@
+frequency = float(input("Enter frequency: "))
+
+if frequency == 50:
+    print("Standard Indian supply frequency")
+elif frequency == 60:
+    print("60 Hz supply frequency")
+else:
+    print("Other frequency")
