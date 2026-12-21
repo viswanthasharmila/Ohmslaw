@@ -1,0 +1,13 @@
+print("DC MOTOR SPEED CALCULATOR")
+
+voltage = float(input("Enter supply voltage: "))
+back_emf = float(input("Enter back EMF: "))
+resistance = float(input("Enter armature resistance: "))
+current = float(input("Enter armature current: "))
+
+print("Voltage drop =", current * resistance)
+
+if voltage > back_emf:
+    print("Motor is operating")
+else:
+    print("Check the input values")
