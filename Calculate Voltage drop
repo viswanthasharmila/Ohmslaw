@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+class VoltageDrop {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter current: ");
+        double current = sc.nextDouble();
+
+        System.out.print("Enter resistance: ");
+        double resistance = sc.nextDouble();
+
+        double voltage = current * resistance;
+
+        System.out.println("Voltage Drop = " + voltage + " V");
+    }
+}
