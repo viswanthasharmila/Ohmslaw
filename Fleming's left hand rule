@@ -1,0 +1,19 @@
+print("FLEMING'S LEFT-HAND RULE")
+
+field = input("Enter magnetic field direction (N/S): ").upper()
+current = input("Enter current direction (IN/OUT): ").upper()
+
+if field == "N" and current == "IN":
+    print("Force direction: Downward")
+
+elif field == "N" and current == "OUT":
+    print("Force direction: Upward")
+
+elif field == "S" and current == "IN":
+    print("Force direction: Upward")
+
+elif field == "S" and current == "OUT":
+    print("Force direction: Downward")
+
+else:
+    print("Invalid input")
