@@ -1,0 +1,8 @@
+print("TRANSFORMER TURNS RATIO")
+
+primary = float(input("Enter primary turns: "))
+secondary = float(input("Enter secondary turns: "))
+
+ratio = primary / secondary
+
+print("Transformer Turns Ratio =", ratio)
