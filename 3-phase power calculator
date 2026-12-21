@@ -1,0 +1,9 @@
+print("THREE PHASE POWER CALCULATOR")
+
+voltage = float(input("Enter line voltage: "))
+current = float(input("Enter line current: "))
+pf = float(input("Enter power factor: "))
+
+power = 1.732 * voltage * current * pf
+
+print("Three Phase Power =", round(power, 2), "Watts")
