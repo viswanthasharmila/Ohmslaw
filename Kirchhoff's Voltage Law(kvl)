@@ -1,0 +1,16 @@
+print("KIRCHHOFF'S VOLTAGE LAW")
+
+supply = float(input("Enter supply voltage: "))
+v1 = float(input("Enter first voltage drop: "))
+v2 = float(input("Enter second voltage drop: "))
+
+total = v1 + v2
+
+print("Total voltage drop =", total)
+
+if abs(supply - total) < 0.000001:
+    print("KVL is satisfied")
+else:
+    print("KVL is not satisfied")
+
+print("Voltage difference =", abs(supply - total), "V")
