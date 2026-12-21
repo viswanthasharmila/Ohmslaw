@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+class BatteryBackup {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter battery capacity (Ah): ");
+        double capacity = sc.nextDouble();
+
+        System.out.print("Enter load current (A): ");
+        double current = sc.nextDouble();
+
+        double backup = capacity / current;
+
+        System.out.println("Battery Backup = " + backup + " Hours");
+    }
+}
