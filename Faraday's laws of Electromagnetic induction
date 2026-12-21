@@ -1,0 +1,12 @@
+print("FARADAY'S LAW OF ELECTROMAGNETIC INDUCTION")
+
+N = int(input("Enter number of turns: "))
+flux1 = float(input("Enter initial magnetic flux: "))
+flux2 = float(input("Enter final magnetic flux: "))
+time = float(input("Enter time taken: "))
+
+if time > 0:
+    emf = -N * (flux2 - flux1) / time
+    print("Induced EMF =", emf, "Volts")
+else:
+    print("Time must be greater than zero")
