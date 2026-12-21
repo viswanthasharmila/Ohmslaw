@@ -1,0 +1,19 @@
+print("COULOMB'S LAW")
+
+k = 9 * 10**9
+
+q1 = float(input("Enter first charge (C): "))
+q2 = float(input("Enter second charge (C): "))
+r = float(input("Enter distance (m): "))
+
+if r > 0:
+    force = k * q1 * q2 / r**2
+
+    print("Electrostatic force =", abs(force), "N")
+
+    if q1 * q2 > 0:
+        print("Force is Repulsive")
+    else:
+        print("Force is Attractive")
+else:
+    print("Distance must be greater than zero")
