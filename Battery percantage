@@ -1,0 +1,6 @@
+capacity = float(input("Enter battery capacity: "))
+remaining = float(input("Enter remaining capacity: "))
+
+percentage = (remaining / capacity) * 100
+
+print("Battery Percentage:", percentage, "%")
