@@ -1,0 +1,8 @@
+print("AUTOMATIC STREET LIGHT SYSTEM")
+
+light = int(input("Enter light intensity (0-100): "))
+
+if light < 40:
+    print("Street Light: ON")
+else:
+    print("Street Light: OFF")
